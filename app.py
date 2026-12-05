@@ -17,7 +17,7 @@ def info(url: str = Query(...)):
     opts = {"quiet": True, "no_warnings": True,
             "skip_download": True,
             "extractor_args": {"youtube": {
-                "player_client": ["android", "web"]}}}
+                "player_client": ["ios", "android", "web"]}}}
     try:
         with yt_dlp.YoutubeDL(opts) as ydl:
             data = ydl.extract_info(url, download=False)
